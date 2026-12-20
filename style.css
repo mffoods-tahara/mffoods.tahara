@@ -666,6 +666,11 @@ body > section:last-of-type a[href="#contact"]:hover{
   padding-right:44px;
 }
 .form-textarea{ height:140px; resize:vertical; line-height:1.8; }
+.qty-row{ display:flex; align-items:center; gap:10px; }
+.qty-row em{ font-style:normal; font-size:15px; color:var(--ink); flex:none; }
+.form-label b{ font-weight:inherit; }
+.form-input[aria-invalid="true"]{ border-color:#B23A2E; }
+.qty-alert{ margin-top:10px; padding:12px 14px; border-radius:var(--r-sm); background:#FBEDEB; color:#8E2A20; font-size:13px; line-height:1.8; font-weight:500; }
 .form-note{ font-size:12px; color:var(--faint); margin-top:6px; line-height:1.8; }
 .radio-group{ display:flex; gap:var(--s1); flex-wrap:wrap; margin-top:6px; }
 .radio-label{
