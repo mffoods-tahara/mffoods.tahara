@@ -297,6 +297,7 @@ body > section:last-of-type a[href="#contact"]:hover{
   font-size:14px; color:#3C3489; line-height:1.95;
 }
 .appeal-box strong{ font-weight:700; }
+.appeal-box a{ color:inherit; text-decoration:underline; text-underline-offset:3px; }
 
 /* ═══════════════════════════════
    ③ 選ばれる理由
