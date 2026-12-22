@@ -763,6 +763,8 @@ body > section:last-of-type li{ margin-bottom:var(--s1); }
 body > section:last-of-type li strong{ color:var(--ink-deep) !important; font-weight:700 !important; }
 body > section:last-of-type strong[style*="color:#534AB7"]{ color:var(--brand) !important; font-weight:700 !important; }
 body > section:last-of-type a{ color:var(--brand) !important; }
+/* 下層ページ（記事型）の問い合わせボタン：上の行で文字色が地色と同じ紫になるため、白に戻す */
+.article-section .section-cta a{ color:#fff !important; }
 body > section:last-of-type > div:last-child > div:last-child{
   margin-top:var(--s5) !important; background:var(--brand-pale) !important;
   border-radius:var(--r) !important; padding:var(--s4) var(--s3) !important;
